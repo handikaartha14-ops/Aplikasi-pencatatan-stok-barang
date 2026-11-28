@@ -1,31 +1,33 @@
-Aplikasi Pencatatan Stok Barang
 
-Deskripsi
 
-Aplikasi Pencatatan Stok Barang merupakan aplikasi sederhana yang digunakan untuk membantu mengelola data persediaan barang.
+A. Identitas Produk Perangkat Lunak
 
-Tujuan
+1. Nama Aplikasi / Software: Aplikasi Pencatatan Stok Barang BSL.
 
-- Mempermudah pencatatan stok barang.
-- Membantu mengelola data barang.
-- Mengurangi kesalahan pencatatan stok.
+2. Kategori Produk: Aplikasi Pengelolaan Persediaan dan Pencatatan Stok Barang.
 
-Fitur
+3. Deskripsi Singkat Fungsi Aplikasi:
+   
+   Aplikasi Pencatatan Stok Barang BSL adalah aplikasi yang dirancang untuk membantu pengelolaan persediaan barang pada usaha Bolu Susu Lembang. Aplikasi ini berfungsi untuk mencatat barang masuk dan barang keluar, memperbarui jumlah stok, serta memantau ketersediaan barang. Aplikasi ini juga membantu mengurangi kesalahan pencatatan secara manual sehingga pengelolaan stok menjadi lebih mudah, cepat, dan efisien.
 
-- Menambahkan data barang.
-- Melihat daftar barang.
-- Memperbarui jumlah stok.
-- Menghapus data barang.
+B. Analisis Perlindungan HAKI Produk
 
-Teknologi
+1. Hak Cipta (Copyright)
 
-- Java
-- GitHub
+- Objek yang Dilindungi:
+  
+  - Kode sumber (Source Code) aplikasi Pencatatan Stok Barang BSL.
+  - Desain antarmuka pengguna (UI/UX Design), seperti tampilan halaman, warna, tombol, dan ikon aplikasi.
+  - Dokumentasi atau panduan penggunaan aplikasi.
+  - Struktur dan tampilan laporan data persediaan barang.
 
-Pembuat
+- Pernyataan Hak Cipta:
+  
+  Hak Cipta © 2026 oleh Handika Artha. Seluruh hak dilindungi sesuai ketentuan lisensi GNU General Public License (GNU GPL).
 
-Handika Artha
+2. Merek (Trademark)
 
-Lisensi
+- Nama Brand: BSL (Bolu Susu Lembang).
+- Logo dan Elemen Visual: Logo aplikasi menggunakan identitas visual BSL yang menggambarkan sistem pengelolaan dan pencatatan stok barang.
+- Fungsi Perlindungan: Melindungi identitas nama dan logo aplikasi agar tidak digunakan pihak lain untuk membuat produk serupa yang dapat membingungkan pengguna.
 
-Proyek ini menggunakan lisensi MIT.
